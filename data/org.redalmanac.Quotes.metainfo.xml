@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.redalmanac.Quotes</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Red Almanac</name>
+  <summary>Offline daily Marxist quote machine and desktop widget</summary>
+  <description>
+    <p>
+      Red Almanac delivers one verified daily quote from the major works of
+      Karl Marx, Friedrich Engels, Vladimir Lenin, Joseph Stalin, Mao Zedong,
+      Ho Chi Minh, and Rosa Luxemburg.
+    </p>
+    <p>
+      All translations are sourced from verified archival editions and bundled
+      inside the Flatpak sandbox with zero network permissions required.
+      Includes Today, Archive, Bookmarks with personal study notes, and a
+      compact desktop widget mode.
+    </p>
+  </description>
+  <launchable type="desktop-id">org.redalmanac.Quotes.desktop</launchable>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="1.1.0" date="2026-12-20">
+      <description>
+        <p>Expanded library to 210 verified quotations (30 per thinker), added full Adw.ViewSwitcher tabs (Today, Archive, Bookmarks, Widget), study notes, and migrated to GNOME 50 runtime.</p>
+      </description>
+    </release>
+  </releases>
+</component>

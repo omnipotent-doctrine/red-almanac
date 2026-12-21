@@ -1,0 +1,31 @@
+{
+  "app-id": "org.redalmanac.Quotes",
+  "runtime": "org.gnome.Platform",
+  "runtime-version": "50",
+  "sdk": "org.gnome.Sdk",
+  "command": "red-almanac",
+  "finish-args": [
+    "--share=ipc",
+    "--socket=fallback-x11",
+    "--socket=wayland"
+  ],
+  "modules": [
+    {
+      "name": "red-almanac",
+      "buildsystem": "simple",
+      "build-commands": [
+        "install -Dm755 src/red_almanac.py /app/bin/red-almanac",
+        "install -Dm644 data/quotes.json /app/share/red-almanac/quotes.json",
+        "install -Dm644 data/org.redalmanac.Quotes.desktop /app/share/applications/org.redalmanac.Quotes.desktop",
+        "install -Dm644 data/org.redalmanac.Quotes.metainfo.xml /app/share/metainfo/org.redalmanac.Quotes.metainfo.xml",
+        "install -Dm644 data/org.redalmanac.Quotes.svg /app/share/icons/hicolor/scalable/apps/org.redalmanac.Quotes.svg"
+      ],
+      "sources": [
+        {
+          "type": "dir",
+          "path": "."
+        }
+      ]
+    }
+  ]
+}

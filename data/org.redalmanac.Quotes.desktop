@@ -1,0 +1,16 @@
+[Desktop Entry]
+Name=Red Almanac
+GenericName=Daily Marxist Quote Widget
+Comment=Verified daily quotes from Marx, Engels, Lenin, Stalin, Mao, Ho Chi Minh, and Rosa Luxemburg
+Exec=red-almanac
+Icon=org.redalmanac.Quotes
+Terminal=false
+Type=Application
+Categories=Education;Literature;Utility;GTK;
+Keywords=quotes;marx;engels;lenin;luxemburg;mao;ho chi minh;widget;offline;
+StartupNotify=true
+Actions=Widget;
+
+[Desktop Action Widget]
+Name=Open Compact Desktop Widget
+Exec=red-almanac --widget

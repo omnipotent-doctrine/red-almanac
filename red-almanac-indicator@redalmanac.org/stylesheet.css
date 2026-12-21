@@ -1,0 +1,72 @@
+.red-almanac-panel-icon {
+    color: #E01B24;
+    icon-size: 16px;
+}
+
+.red-almanac-button:hover .red-almanac-panel-icon,
+.red-almanac-button:active .red-almanac-panel-icon {
+    color: #F66151;
+}
+
+.red-almanac-menu-item {
+    padding: 0;
+}
+
+.red-almanac-popup {
+    width: 328px;
+    padding: 14px 16px 12px 16px;
+    spacing: 10px;
+}
+
+.red-almanac-quote {
+    font-size: 13.5px;
+    line-height: 1.48;
+    color: #F2F2F0;
+}
+
+.red-almanac-meta {
+    font-size: 12px;
+    color: #A6A6A2;
+    padding-bottom: 4px;
+}
+
+.red-almanac-actions {
+    spacing: 8px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.red-almanac-action-btn {
+    padding: 6px 10px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #E6E6E2;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition-duration: 120ms;
+}
+
+.red-almanac-action-btn:hover,
+.red-almanac-action-btn:focus {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.red-almanac-action-btn:active {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.red-almanac-action-primary {
+    color: #FFFFFF;
+    background-color: #C01C28;
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.red-almanac-action-primary:hover,
+.red-almanac-action-primary:focus {
+    background-color: #E01B24;
+}
+
+.red-almanac-action-primary:active {
+    background-color: #A51D2D;
+}

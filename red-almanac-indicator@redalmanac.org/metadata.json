@@ -1,0 +1,9 @@
+{
+  "uuid": "red-almanac-indicator@redalmanac.org",
+  "name": "Red Almanac",
+  "description": "Minimal offline daily Marxist quote indicator reading from a bundled 210-quote library.",
+  "shell-version": [
+    "50"
+  ],
+  "version": 1
+}
